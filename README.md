@@ -1,4 +1,4 @@
-# Hi :dizzy:
+# Hello :dizzy:
 
 I am an MSc student in Artificial Intelligence, a BSc Engineer in Applied Computer Science, and a professional D365 F&O Developer.
 
