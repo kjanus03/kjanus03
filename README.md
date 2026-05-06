@@ -39,19 +39,6 @@ A 2D speed-running platformer in Java (JavaFX + FXGL). Developed for Software En
 
 ---
 
-## 🔬 Research Projects
-
-### [🎶 Spotify Skipping Classifier ❌](https://github.com/kjanus03/spotify-skipping-classification) alongside the [Report](https://github.com/kjanus03/spotify-skipping-classification/blob/master/raport_kacper_janus_3.pdf)
-My personal ML model (pandas, scikit-learn) for predicting my own Spotify listening habit - classifier predicting whether I will skip a track based on streaming history and song features.
-* Processes Spotify streaming history into features alongside extracting my own features used for furhter research.
-* Uses ML pipelines (ColumnTransformer, scaling, one-hot encoding) with DecisionTree, RandomForest, and SVM models.
-* Implements under-/over-sampling and outlier removal to handle imbalanced data.
-
-### [✈️ Plane Direction Detector 🧭](https://github.com/kjanus03/plane-direction-detector)
-Computer vision project (PyTorch) to detect airplanes in images and classify their flight heading using a neural network.
-  * In construction!
----
-
 ## 🛠️ Skills & Technologies
 
 * **Enterprise & Backend:** D365 F&O, X++, Java (Spring Boot), PHP, C++
@@ -60,5 +47,3 @@ Computer vision project (PyTorch) to detect airplanes in images and classify the
 * **Desktop & Game Dev:** PyQt5, JavaFX, FXGL, pygame
 * **Databases:** SQL, PostgreSQL, MySQL, MongoDB
 * **Tools & Practices:** Git, Docker, Maven, PyTest, JUnit, XAMPP, UML, Figma, DVC, aiohttp
-
-
