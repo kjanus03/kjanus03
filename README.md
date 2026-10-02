@@ -8,17 +8,18 @@ I'm working with enterprise architecture (X++ extensions and SQL for Dynamics 36
 
 ## 👤 Personal Projects
 
+### [✒️ ogonki 🇵🇱](https://github.com/kjanus03/ogonki)
+A Python package, published on PyPI, that restores Polish diacritics in text typed without them (`zolw zjadl salate` → `żółw zjadł sałatę`). Built end to end: data, training, evaluation, packaging and CI/CD.
+* Character-level CNN trained in PyTorch on Polish web text (FineWeb-2), with labels generated automatically by stripping diacritics.
+* 98.46% word accuracy on held-out text vs. 96.80% for a dictionary baseline, i.e. about half the errors.
+* Tiny 0.8 MB model that runs offline with NumPy only (~125k characters/s on a laptop CPU). Install with `pip install ogonki`.
+* GitHub Actions builds and tests every push, and publishes releases to PyPI via trusted publishing.
+
 ### [🕸️ OLX Scraper 📄](https://github.com/kjanus03/olx-scrapper)
 A self-initiated Python (PyQt5) desktop app for scraping OLX based on user queries.
 * Define and manage custom search queries; async scraping via aiohttp.
 * Sortable table view with export to CSV/Excel/JSON/XML and history logs.
 * Configurable settings (page limits, GUI size) and Dark Mode toggle.
-
-### [🔭 Sky Session Planner 📅](https://github.com/kjanus03/star-session-planner)
-A passion project Flask web app (Python, JavaScript, HTML, CSS)  for planning stargazing sessions in user-picked locations based on various conditions. Uses several APIs.
-* Integrates OpenStreetMap & OpenElevation for site data.
-* Fetches weather from Open-Meteo and computes celestial events with Skyfield.
-* Works for any geographic location on Earth.
 
 ---
 
